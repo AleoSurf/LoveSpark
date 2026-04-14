@@ -72,7 +72,7 @@ LoveSpark 是一款 Y2K 风格的恋爱约会助手网页应用，帮助情侣�
 
 - Node.js 18+ 
 - npm or yarn
-- SiliconFlow API Key (get it from [siliconflow.com](https://www.siliconflow.com))
+- SiliconFlow API Key (get it from [siliconflow.com](https://www.siliconflow.com)) swim~ swim~
 
 ### Installation / 安装
 
